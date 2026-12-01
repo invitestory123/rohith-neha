@@ -67,4 +67,11 @@ window.WEDDING_DATA = {
     coupleHero: "./editable/assets/couple-hero.png",
     mapPreview: "./editable/assets/map-preview.jpg",
   },
+
+  audio: {
+    bgm: "./editable/assets/bgm.mp3",
+    title: "Imaye Theme 1 (No One Has Two Hearts) — Shabir Sulthan",
+    loop: true,
+    volume: 0.7,
+  },
 };
