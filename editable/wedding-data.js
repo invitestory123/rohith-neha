@@ -10,14 +10,14 @@ window.WEDDING_DATA = {
       fullName: "Rohith",
       line: "",
       note: "",
-      photo: "./editable/assets/groom.jpg",
+      photo: "",
     },
     bride: {
       name: "Neha",
       fullName: "Neha",
       line: "",
       note: "",
-      photo: "./editable/assets/bride.jpg",
+      photo: "",
     },
   },
 
