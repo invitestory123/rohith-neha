@@ -10,14 +10,14 @@ window.WEDDING_DATA = {
       fullName: "Rohith",
       line: "",
       note: "",
-      photo: "./editable/assets/groom.png",
+      photo: "./editable/assets/groom.jpg",
     },
     bride: {
       name: "Neha",
       fullName: "Neha",
       line: "",
       note: "",
-      photo: "./editable/assets/bride.png",
+      photo: "./editable/assets/bride.jpg",
     },
   },
 
@@ -26,6 +26,7 @@ window.WEDDING_DATA = {
     endISO: "2027-01-10T21:00:00+05:30",
     dateDay: "10",
     dateMonthYear: "January 2027",
+    saveTheDateLabel: "Reserve this day for us",
     dateLabel: "Sunday, 10 January 2027",
     dateShort: "10 · 01 · 2027",
     timeLabel: "Marriage 11:00 – 11:30 AM · Reception 5:00 – 9:00 PM",
@@ -64,9 +65,16 @@ window.WEDDING_DATA = {
   },
 
   images: {
-    coupleHero: "./editable/assets/couple-hero.png",
+    coupleHero: "./editable/assets/couple-hero.jpg",
     mapPreview: "./editable/assets/map-preview.jpg",
   },
+
+  album: [
+    "./editable/assets/album-1.jpg",
+    "./editable/assets/album-2.jpg",
+    "./editable/assets/album-3.jpg",
+    "./editable/assets/album-4.jpg",
+  ],
 
   audio: {
     bgm: "./editable/assets/bgm.mp3",
