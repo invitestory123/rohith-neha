@@ -65,7 +65,7 @@ window.WEDDING_DATA = {
   },
 
   images: {
-    coupleHero: "./editable/assets/couple-hero.jpg",
+    coupleHero: "./editable/assets/couple-hero.png",
     mapPreview: "./editable/assets/map-preview.jpg",
   },
 
