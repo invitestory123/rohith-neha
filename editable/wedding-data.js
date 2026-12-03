@@ -9,7 +9,7 @@ window.WEDDING_DATA = {
       name: "Rohith",
       fullName: "Rohith",
       line: "Son of Mr. Rajesh & Mrs. Rajani",
-      note: "Chozhiyattil House, Edayur (Po), Valanchery",
+      note: "",
       photo: "",
     },
     bride: {
